@@ -1,0 +1,7 @@
+table,raw_rows,columns,missing_cells,exact_duplicates,clean_rows,invalid_dates_or_amounts
+customers,99441,5,0,0,99441,0
+orders,99441,8,4908,0,99441,0
+items,112650,7,0,0,112650,0
+payments,103886,5,0,0,103886,0
+products,32951,9,2448,0,32951,0
+categories,71,2,0,0,71,0

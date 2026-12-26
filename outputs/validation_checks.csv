@@ -1,0 +1,11 @@
+check,passed
+monthly revenue equals KPI revenue,True
+monthly order count equals KPI orders,True
+customer revenue split reconciles each month,True
+"repeat purchase rate within [0,100]",True
+"cohort customer retention within [0,100]",True
+cohort month zero is 100%,True
+cohort retention and inactivity sum to 100,True
+"monthly inactivity within [0,100]",True
+volume plus AOV effect reconciles where defined,True
+unique month rows,True

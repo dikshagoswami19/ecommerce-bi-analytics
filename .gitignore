@@ -1,0 +1,9 @@
+data/*
+!data/README.md
+*.db
+*.db-*
+*.zip
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
